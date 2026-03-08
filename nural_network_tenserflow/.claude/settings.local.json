@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python house_price_prediction.py)",
+      "Bash(pip install pandas scikit-learn matplotlib)",
+      "Bash(pip install tensorflow)",
+      "Bash(python predict.py)",
+      "Bash(python -c \"import sys; print\\(sys.executable\\)\")",
+      "Bash(pip show tensorflow scikit-learn pandas matplotlib)"
+    ]
+  }
+}
